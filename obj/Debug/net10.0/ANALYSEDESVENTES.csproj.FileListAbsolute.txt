@@ -1,0 +1,14 @@
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\bin\Debug\net10.0\ANALYSEDESVENTES.exe
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\bin\Debug\net10.0\ANALYSEDESVENTES.deps.json
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\bin\Debug\net10.0\ANALYSEDESVENTES.runtimeconfig.json
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\bin\Debug\net10.0\ANALYSEDESVENTES.dll
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\bin\Debug\net10.0\ANALYSEDESVENTES.pdb
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.AssemblyInfoInputs.cache
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.AssemblyInfo.cs
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.csproj.CoreCompileInputs.cache
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.dll
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\refint\ANALYSEDESVENTES.dll
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.pdb
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ANALYSEDESVENTES.genruntimeconfig.cache
+C:\Users\brufi\OneDrive\Documents\ANALYSEDESVENTES\obj\Debug\net10.0\ref\ANALYSEDESVENTES.dll
